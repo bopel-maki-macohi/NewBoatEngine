@@ -1,16 +1,14 @@
 package newboat;
 
+import flixel.FlxG;
 import flixel.FlxState;
 
 class InitState extends FlxState
 {
-	override public function create()
+	override function create()
 	{
 		super.create();
-	}
 
-	override public function update(elapsed:Float)
-	{
-		super.update(elapsed);
+		FlxG.switchState(() -> new newboat.play.PlayState());
 	}
 }

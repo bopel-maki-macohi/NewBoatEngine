@@ -1,0 +1,13 @@
+{
+    "audio": [
+        "Inst",
+        "Voices-bf",
+        "Voices-dad"
+    ],
+    "bpmChanges": [
+        {
+            "t": 0,
+            "bpm": 100
+        }
+    ]
+}

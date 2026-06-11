@@ -1,0 +1,1 @@
+using newboat.AssetPaths;
